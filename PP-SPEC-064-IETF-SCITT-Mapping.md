@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Status | DRAFT v0.1 |
-| Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
+| Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
 | License | Apache License 2.0 |
 | Maps to | IETF SCITT: RFC 9943 (SCITT Architecture), RFC 9942 (COSE Receipts), and draft-ietf-scitt-scrapi-11 (informative) |
@@ -68,7 +68,7 @@ Exact upstream construct names, type URIs, and identifiers SHOULD be taken from 
 | Artifact | The tested product, agent, or system version identified in the proof record. A ProofBundle™ is a separate subject, identified by digest. | A SCITT Artifact is any item moving along a supply chain. The tested system and the proof artifact about it MUST NOT be conflated. |
 | Statement (payload with a declared media type) | A proof record, ProofBundle™ `packet.json`, `proofregister.json`, or `proofstamp.json`. | The payload `content_type` SHOULD identify the Proof Protocol object type and specification version (`proof_protocol.spec_version`). |
 | Signed Statement (COSE_Sign1, CWT Claims `iss` and `sub`) | The Proof Protocol artifact signed by its producer. `sub` SHOULD carry a stable identifier such as the Proof Record ID (`PR-YYYY-NNNNN`) or `verifier.root_hash`. | RFC 9943 permits detached or hashed payloads, so the ProofBundle™ MAY remain in its own storage and be bound by digest. |
-| Issuer | The party that signs the Statement: the ProofBundle™ assembler, the witness, or HACKERverse® for `proofstamp.json`. | Issuer identity is not witness independence. Independence is established under PP-SPEC-001 Section 7 and the PP-SPEC-005 eligibility gates. |
+| Issuer | The party that signs the Statement: the ProofBundle™ assembler, the witness, or the ProofStamp issuer for `proofstamp.json`. | Issuer identity is not witness independence. Independence is established under PP-SPEC-001 Section 7 and the PP-SPEC-005 eligibility gates. |
 | Registration Policy | A Transparency Service policy MAY require `packet.json` schema validity, presence of `nist-pulse.json` and `witness.json`, and a declared `verifier.verdict`. | Acceptance under a Registration Policy is an admission decision, not a Proof of Efficacy determination. |
 | Transparency Service and Verifiable Data Structure | An external append-only registration point that MAY complement ProofRegister™. | ProofRegister™ remains the canonical Proof Protocol ledger (PP-SPEC-003 Section 8). SCITT registration is additional, not a substitute. |
 | Registration (SCRAPI Register Signed Statement, `POST /entries`) | Submission of a signed Proof Protocol artifact after ProofBundle™ assembly. | Registration occurs after execution and MUST NOT be presented as the pre-execution commitment recorded in `nist-pulse.json`. |
@@ -108,7 +108,7 @@ A framework mapping therefore establishes **interoperability**, not architectura
 
 ## 9. Relationship to Proof Protocol
 
-This mapping is part of the Proof Protocol specification family maintained by Nebulonium, Inc.
+This mapping is part of the Proof Protocol specification family maintained by Craig Thomas Ellrod.
 
 The relationship is intentionally asymmetric:
 

@@ -1,7 +1,7 @@
 # PP-SPEC-064: Proof of Efficacy Mapping to IETF SCITT
 
 **Status:** DRAFT v0.1
-**Author:** Craig Ellrod / Nebulonium, Inc. / HACKERverse®
+**Author:** Craig Thomas Ellrod
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-064-IETF-SCITT-Mapping.md`](./PP-SPEC-064-IETF-SCITT-Mapping.md)
@@ -32,4 +32,4 @@ The Proof Protocol mapping is independently authored. IETF SCITT names, identifi
 
 This specification references IETF RFC 9943, IETF RFC 9942, and the Internet-Draft draft-ietf-scitt-scrapi-11. Copyright (c) 2026 IETF Trust and the persons identified as the document authors. All rights reserved. (Notice source: RFC 9943, https://www.rfc-editor.org/rfc/rfc9943.html.) No IETF text or Code Components are reproduced.
 
-Proof Protocol, ProofStamp, ProofBundle, and ProofRegister are trademarks of Nebulonium, Inc.
+Proof Protocol, ProofStamp, ProofBundle, and ProofRegister are trademarks of Craig Thomas Ellrod.

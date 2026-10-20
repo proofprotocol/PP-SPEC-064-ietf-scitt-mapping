@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-064: Proof of Efficacy Mapping to IETF SCITT
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
