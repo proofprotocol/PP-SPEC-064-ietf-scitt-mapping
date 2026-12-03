@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | IETF SCITT: RFC 9943 (SCITT Architecture), RFC 9942 (COSE Receipts), and draft-ietf-scitt-scrapi-11 (informative) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -102,7 +102,7 @@ External frameworks can identify **what to test or examine**, or how a result is
 
 No external framework is required for Proof Protocol to operate. An implementation MAY use IETF SCITT, another recognized framework or standard, a proprietary threat model, several frameworks simultaneously, or no external framework when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A framework mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -122,7 +122,7 @@ IETF SCITT is external work of the Internet Engineering Task Force, developed in
 
 IETF documents are subject to BCP 78 and the IETF Trust's Legal Provisions Relating to IETF Documents (https://trustee.ietf.org/license-info). The RFC 9943 copyright notice states that the document is "subject to BCP 78 and the IETF Trust's Legal Provisions Relating to IETF Documents" in effect on the date of publication, and that "Code Components extracted from this document must include Revised BSD License text" as described in Section 4.e of the Trust Legal Provisions (https://www.rfc-editor.org/rfc/rfc9943.html). Under Section 3.c.iii of the Trust Legal Provisions, unmodified excerpts of IETF Documents may be reproduced provided "each such portion is clearly attributed to IETF and identifies the RFC or other IETF Document" (https://trustee.ietf.org/assets/trust-legal-provisions/). The Trust Legal Provisions do not license modification of IETF Documents outside the IETF Standards Process.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Where upstream material is copyrighted, licensed with conditions, or access-controlled, contributors MUST NOT copy upstream normative text into this repository merely to make the mapping self-contained. Reference identifiers and independently authored descriptions should be used.
 
@@ -146,4 +146,4 @@ This mapping is versioned independently of IETF SCITT. Publication of SCRAPI as 
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
