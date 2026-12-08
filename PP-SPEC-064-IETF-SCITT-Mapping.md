@@ -1,11 +1,14 @@
 # PP-SPEC-064: Proof of Efficacy Mapping to IETF SCITT
 
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
 | Field | Value |
 |---|---|
-| Status | DRAFT v0.1 |
+| Status | DRAFT v0.2 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | CC BY 4.0 (earlier releases Apache License 2.0) |
+| License | CC BY 4.0 |
 | Maps to | IETF SCITT: RFC 9943 (SCITT Architecture), RFC 9942 (COSE Receipts), and draft-ietf-scitt-scrapi-11 (informative) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -122,7 +125,7 @@ IETF SCITT is external work of the Internet Engineering Task Force, developed in
 
 IETF documents are subject to BCP 78 and the IETF Trust's Legal Provisions Relating to IETF Documents (https://trustee.ietf.org/license-info). The RFC 9943 copyright notice states that the document is "subject to BCP 78 and the IETF Trust's Legal Provisions Relating to IETF Documents" in effect on the date of publication, and that "Code Components extracted from this document must include Revised BSD License text" as described in Section 4.e of the Trust Legal Provisions (https://www.rfc-editor.org/rfc/rfc9943.html). Under Section 3.c.iii of the Trust Legal Provisions, unmodified excerpts of IETF Documents may be reproduced provided "each such portion is clearly attributed to IETF and identifies the RFC or other IETF Document" (https://trustee.ietf.org/assets/trust-legal-provisions/). The Trust Legal Provisions do not license modification of IETF Documents outside the IETF Standards Process.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and licensed under CC BY 4.0 (see LICENSE.md). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Where upstream material is copyrighted, licensed with conditions, or access-controlled, contributors MUST NOT copy upstream normative text into this repository merely to make the mapping self-contained. Reference identifiers and independently authored descriptions should be used.
 
